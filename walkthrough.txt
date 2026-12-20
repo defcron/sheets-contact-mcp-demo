@@ -1,0 +1,4 @@
+1. Discovered tools: search_contacts, add_contact
+2. Search result: [{"name":"Ada Example","email":"ada@example.com","company":"Example Studio"}]
+3. Simulated add: {"contact":{"name":"Demo Contact","email":"demo@example.com","company":""},"mode":"simulation","persisted":false}
+PASS: public demo only. No Google Sheet was accessed.

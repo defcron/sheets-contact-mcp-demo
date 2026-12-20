@@ -19,3 +19,7 @@ Tests cover tool discovery, synthetic search and simulated adds, origin and bear
 ## Private integration offer
 
 A scoped C$150 private connector setup and handover can be discussed at jeremy@jeremycarter.ca. Hosting and Google account access are arranged separately.
+
+## Recorded walkthrough
+
+Run `node scripts/walkthrough.mjs` to discover the live demo tools, search a synthetic contact and verify that the simulated add is not persisted. The captured output is in [walkthrough.txt](walkthrough.txt).
